@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>The new AVANTE > 하이하이트 | 현대자동차</title>
+<title>The new AVANTE 하이하이트 | 현대자동차</title>
 <link rel="shortcut icon" type="image/x-icon" href="img/hyundai_logo_icon_181240.png">
-<script src="http://code.jquery.com/jquery-3.7.0.js"></script><!-- 제이쿼리 -->
+<script src="https://code.jquery.com/jquery-3.7.0.js"></script><!-- 제이쿼리 -->
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100;300;700;900&family=Roboto:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/default.css">
 
@@ -28,13 +28,13 @@
 					<li><a href="#">서비스/멤버십</a></li>
 					<li><a href="#">디지털/고객지원</a></li>
 					<li><a href="#">브랜드</a></li>
-					<li><a href="#" id='font'>SHOP</a></li>
+					<li><a href="#" id="font">SHOP</a></li>
 				</ul>
 				
 				<ul class="center_gnb">
 					<li><a href="">전기·수소차<span>보조금조회</span></a></li>
 					<li><a href="">KR<img src="img/triangle.png" alt="아래 화살표" class="triangle"></a></li>
-					<img src="img/bulkhead.png" alt="칸막이" class="bulkhead">
+					<li><img src="img/bulkhead.png" alt="칸막이" class="bulkhead"></li>
 				</ul>
 				<div class="right_gnb">
 					<ul>
@@ -53,8 +53,8 @@
 					<p id="visual_p1">The new AVANTE</p>
 					<p id="visual_p2">지금, 더 매력적인</p>
 					<p id="visual_p3">19,750,000원 부터</p>
-					<button class="visual_button" id="visual_button1"><a href="#">카탈로그</a></button>
-					<button class="visual_button" id="visual_button2"><a href="#">가격표 다운로드</a></button>
+					<button class="visual_button" id="visual_button1">카탈로그</button>
+					<button class="visual_button" id="visual_button2">가격표 다운로드</button>
 					<a href="#"><img src="img/heart.png" alt="하트" id="heart"></a>
 				</div>
 			</div>
@@ -77,8 +77,8 @@
 							<text transform="matrix(1 0 0 1 9.5942 23.9004)" fill="#FFFFFF" font-family="'AdobeMyungjoStd-Medium-KSCpc-EUC-H'" font-size="14">구매 상담 신청 &gt;</text>
 						</svg>
 					</a>
-					<a href="#"><p>내 차 만들기 ></p></a>
-					<a href="#"><p>시승 신청 ></p></a>
+					<a href="#"><p>내 차 만들기 </p></a>
+					<a href="#"><p>시승 신청 </p></a>
 				</div>				
 			</div>
 			
@@ -106,8 +106,11 @@
 						<div class="condiv">
 							<p>Design</p>
 							<p>다이내믹한 디자인으로 스포티하면서도 <br>감각적인 스타일을 완성하였습니다.</p>
-							<div class="box1 plus" onclick="plus(2)"><span>+</span></div>
-							<p class="t1">더 알아보기</p>
+							<div class="test_1" data-idx="0">
+								<div class="box1 plus" onclick="plus(2)"><span>+</span></div>
+								<p class="t1">더 알아보기</p>
+							</div>
+							
 						</div>
 					</div>
 				</div>
@@ -1082,7 +1085,7 @@
 							<div class="contents_11_mein">
 								<img src="img/contents_11/contents_11_2.jpg" alt="대용량 브레이크 패키지">
 								<h4>대용량 브레이크 패키지</h4>
-								<p>- 구성품목 : 레드 캘리퍼 &apm; 대용량 디스크 &apm; 로우 스틸 패드<br>[대용량 디스크] 디스크 사이즈 증대로 안정적인 제동 성능을 제공합니다.<br>[레드 캘리퍼 &apm; 로우 스틸 패드] 피스톤 사이즈가 증대된 레드 컬러 캘리퍼와 로우 스틸 패드적용으로 안정적인 제동력을 제공합니다.<br>&#10029; 대용량 브레이크 패키지는 아반떼 N Line Hybrid 차량에는 적용되지 않습니다.</p>
+								<p>- 구성품목 : 레드 캘리퍼 &amp; 대용량 디스크 &amp; 로우 스틸 패드<br>[대용량 디스크] 디스크 사이즈 증대로 안정적인 제동 성능을 제공합니다.<br>[레드 캘리퍼 &amp; 로우 스틸 패드] 피스톤 사이즈가 증대된 레드 컬러 캘리퍼와 로우 스틸 패드적용으로 안정적인 제동력을 제공합니다.<br>&#10029; 대용량 브레이크 패키지는 아반떼 N Line Hybrid 차량에는 적용되지 않습니다.</p>
 							</div>
 
 							<div class="contents_11_mein">
@@ -1441,7 +1444,7 @@
 									<div class="contents_13_display_flex">
 										<table class="contents_13_table_9">
 											<tr><td class="header">LPi 1.6 + 빌트인 캠</td></tr>
-											<tr><td>정부 신고 연비 <p>복합 : 10.3km/ℓ <br>도심 : 9.1km/ℓ <br>고속도로 : 12.1km/ℓ/p></td></tr>
+											<tr><td>정부 신고 연비 <p>복합 : 10.3km/ℓ <br>도심 : 9.1km/ℓ <br>고속도로 : 12.1km/ℓ</p></td></tr>
 											<tr><td>CO₂ 배출량 <p>126g/km</p></td></tr>
 											<tr><td>배기량 <p>1,591cc</p></td></tr>
 											<tr><td>공차중량 <p>1,275(C)kg</p></td></tr>

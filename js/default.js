@@ -150,6 +150,11 @@ function minus(i){
 	 document.querySelector(".contents_"+i+"_displey_none").style.display="none"
 };
 
+contents_7_body_vi.forEach(function(contents_7_body_none){
+	contents_7_body_none.style.display="none";
+});
+
+
 // contents_5
 const background_img = document.querySelector(".contents_5")
 const contents_5_bottom_div = document.querySelectorAll(".contents_5_bottom_div")
@@ -412,3 +417,4 @@ function prev_2(){
 	contnets_13_right_con.forEach(function(contents_13_right_con){contents_13_right_con.style.display="none";})
 	document.querySelector(".contents_13_con_"+l+"_table").style.display="block";
 }
+
