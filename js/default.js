@@ -123,7 +123,7 @@ function color_n_line(i){
 const contents_4_img = document.querySelectorAll(".contents_4_img");
 const contents_4_1_1_border_top = document.querySelectorAll(".contents_4_1_1_border_top");
 
-contents_4_1_1_border_top.forEach(function(interuir){ interuir.style.boderTop="3px solid #ccc"; });
+contents_4_1_1_border_top.forEach(function(interuir){ interuir.style.borderTop="3px solid #ccc"; });
 contents_4_1_1_border_top[0].style.borderTop="3px solid blue";
 
 contents_4_img.forEach(function(img){ img.style.display="none"; });
